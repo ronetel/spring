@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат</title>
+</head>
+<body>
+<h2>Результат вычисления</h2>
+<p th:text="|Результат: ${num1}
+        ${operation == 'add' ? '+' :
+          operation == 'subtract' ? '−' :
+          operation == 'multiply' ? '×' : '÷'}
+        ${num2} = ${result}|"></p>
+<br/>
+<a href="/calculator">Вычислить ещё</a> |
+<a href="/">Главная</a>
+</body>
+</html>
